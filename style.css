@@ -1,0 +1,160 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f2f2f2;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container {
+    background: white;
+    width: 90%;
+    max-width: 900px;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 0 10px #ccc;
+}
+h1{
+    margin-bottom: 15px;
+    color: #333;
+}
+p{
+    margin-bottom: 20px;
+    color: #555;
+}
+.busca{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+input{
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 8px;
+}
+button{
+    padding: 10px 15px;
+    border: none;
+    background: #ffcb05;
+    color: #333;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+}
+button:hover {
+    background: #f2b807;
+}
+.erro {
+    color: red;
+    font-weight: bold;
+}
+
+.pokemon-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+    flex-wrap: nowrap;
+}
+
+.pokemon-imagem {
+    width: 180px;
+    height: 180px;
+    border: 8px solid red;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    flex-shrink: 0;
+}
+
+.pokemon-imagem img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+}
+
+.pokemon-info {
+    width: 450px;
+    min-height: 180px;
+    border: 8px solid black;
+    border-radius: 30px;
+    padding: 25px;
+    background: white;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.pokemon-info h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: #222;
+}
+
+.pokemon-info p {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+@media (max-width: 768px) {
+    body {
+        align-items: flex-start;
+        padding: 20px;
+    }
+
+    .container {
+        width: 100%;
+        padding: 20px;
+        margin-top: 20px;
+    }
+
+    .busca {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    .pokemon-card {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .pokemon-imagem {
+        width: 160px;
+        height: 160px;
+    }
+
+    .pokemon-imagem img {
+        width: 110px;
+        height: 110px;
+    }
+
+    .pokemon-info {
+        width: 100%;
+        min-height: auto;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .pokemon-info h2 {
+        font-size: 28px;
+    }
+
+    .pokemon-info p {
+        font-size: 18px;
+    }
+}
