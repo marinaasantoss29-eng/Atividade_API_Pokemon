@@ -1,7 +1,46 @@
-# Busca de Pokémon com PokeAPI
+# Busca de Pokémons com API
 
-Este projeto foi desenvolvido para a atividade prática de consumo de APIs.
+Projeto desenvolvido para a disciplina de Programação para Internet I.
+O sistema realiza a busca de Pokémons utilizando a PokeAPI através de PHP.
 
-A API escolhida foi a PokeAPI, que retorna informações sobre Pokémon, como nome, imagem, altura, peso e tipo.
+## Tecnologias Utilizadas
+- HTML
+- CSS
+- PHP
+- PokeAPI
 
-O projeto utiliza HTML, CSS, JavaScript e PHP. O consumo da API é feito pelo arquivo api.php, que retorna os dados em formato JSON para serem exibidos no front-end.
+## Funcionalidades
+- Busca de Pokémon por nome
+- Exibição de imagem do Pokémon
+- Exibição de informações do Pokémon
+- Tratamento de erro caso o Pokémon não exista
+- Layout responsivo
+
+## Estrutura do Projeto
+```bash
+projeto-api/
+│
+├── index.html
+├── style.css
+├── api.php
+└── README.md
+```
+
+## API Utilizada
+https://pokeapi.co/
+
+## Como Executar
+1. Coloque os arquivos em uma pasta no XAMPP dentro de:
+   htdocs
+
+2. Inicie o Apache no XAMPP.
+
+3. Abra no navegador:
+
+```bash
+http://localhost/NOME_DA_PASTA/index.html
+```
+
+## Autor
+
+Marina Santos

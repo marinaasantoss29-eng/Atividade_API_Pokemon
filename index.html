@@ -1,23 +1,36 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title> Busca de Pokémons</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <main class="container">
-            <h1>Busca de Pokémons</h1>
-            <p>Digite o nome de um pokémon para buscar</p>
 
-            <div class="busca">
-                <input type= "text" id="pokemon" placeholder="Ex: pikachu">
-                <button onclick="buscarPokemon()">Buscar</button>
-            </div>
-            <div id="resultado"></div>
-        </main>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Busca de Pokémons</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 
-        <script src="script.js"></script>
-    </body>
+<body>
+
+    <main class="container">
+        <h1>Busca de Pokémons</h1>
+        <p class="texto">
+            Digite o nome de um Pokémon para buscar informações.
+        </p>
+
+        <form action="api.php" method="GET" class="busca">
+            <input
+                type="text"
+                name="pokemon"
+                placeholder="Ex: pikachu"
+                required>
+
+            <button type="submit">
+                Buscar
+            </button>
+
+        </form>
+
+    </main>
+
+</body>
+
 </html>
